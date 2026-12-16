@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <clipPath id="badge-clip">
+      <rect x="6" y="6" width="52" height="52" rx="16" transform="rotate(-5 32 32)" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#badge-clip)">
+    <rect x="0" y="0" width="64" height="64" fill="#e0eee7" />
+    <circle cx="48" cy="17" r="12" fill="#f6e8b0" />
+  </g>
+  <rect x="6" y="6" width="52" height="52" rx="16" transform="rotate(-5 32 32)" fill="none" stroke="#214b40" stroke-width="4.2" />
+  <path d="M25 16.5V38.5C25 43.5 28.5 46.5 34 46.5H35.5" fill="none" stroke="#214b40" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17.5 26.5H34.5" fill="none" stroke="#214b40" stroke-width="6.5" stroke-linecap="round" />
+  <circle cx="45" cy="45" r="4" fill="#3b6e61" />
+</svg>
